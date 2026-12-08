@@ -22,19 +22,19 @@ const TIKTOK_POSTS = [
   {
     title: 'Cute Clay Keychain Charms at Campus!',
     caption: 'Look how lightweight our handmade air-dry clay charms look — zero cracks and super easy to shape!',
-    image: '/assets/clover/tiktok-1.jpg',
+    image: './assets/clover/tiktok-1.jpg',
     likes: '1.4K · 0:24',
   },
   {
     title: 'Sculpting a Mini Pink Tulip in 60s',
     caption: 'Using just two CLOVER individual clay packets (Coral Pink + Mint Green) for a quick beginner flower.',
-    image: '/assets/clover/tiktok-2.jpg',
+    image: './assets/clover/tiktok-2.jpg',
     likes: '2.9K · 0:42',
   },
   {
     title: 'CLOVER Clay Kit Unboxing & Mini Dessert Craft',
     caption: 'Creating tiny ice cream cones and cake slices with the RM 8.00 Clay Clover Kit Set!',
-    image: '/assets/clover/tiktok-3.jpg',
+    image: './assets/clover/tiktok-3.jpg',
     likes: '2.1K · 0:35',
   },
 ];
@@ -177,7 +177,7 @@ function renderCart(confirmedOrder = null) {
     cartFooter.style.display = 'none';
     cartBody.innerHTML = `
       <div class="form-box" style="text-align:center; padding:28px 18px;">
-        <img src="/assets/clover/clover-mascot.png" alt="CLOVER Mascot" style="width:90px; height:90px; margin:0 auto 10px; object-fit:contain;" />
+        <img src="./assets/clover/clover-mascot.png" alt="CLOVER Mascot" style="width:90px; height:90px; margin:0 auto 10px; object-fit:contain;" />
         <h4 style="font-family:'Fredoka',sans-serif; font-size:20px; color:var(--purple); margin:0 0 6px;">Your bag is empty!</h4>
         <p style="font-size:14px; font-weight:600; color:#555;">Pick Individual Clay colours or grab a Clay Clover Kit Set to start crafting.</p>
       </div>
@@ -339,7 +339,7 @@ document.querySelectorAll('[data-social]').forEach((btn) => {
     openInfoModal(
       `CLOVER on ${plat.charAt(0).toUpperCase() + plat.slice(1)}`,
       `<div style="text-align:center;">
-        <img src="/assets/clover/clover-mascot.png" alt="CLOVER Mascot" style="width:90px; height:90px; margin:0 auto 10px; object-fit:contain;" />
+        <img src="./assets/clover/clover-mascot.png" alt="CLOVER Mascot" style="width:90px; height:90px; margin:0 auto 10px; object-fit:contain;" />
         <p style="font-family:'Fredoka',sans-serif; font-size:20px; color:var(--purple); margin-bottom:8px;">${handle}</p>
         <p style="font-size:14px; font-weight:600;">Follow us on ${plat} for air-dry clay tutorials, behind-the-scenes crafting by our UiTM Alor Gajah team, and booth restock updates!</p>
       </div>`
@@ -392,9 +392,9 @@ if (tiktokCards.length === 3) {
 const clayMainImg = document.getElementById('clay-main-img');
 if (clayMainImg) {
   const slides = [
-    '/assets/clover/purple-clay-packet.jpg',
-    '/assets/clover/clay-grid.jpg',
-    '/assets/clover/clay-packets-purple-bg.jpg',
+    './assets/clover/purple-clay-packet.jpg',
+    './assets/clover/clay-grid.jpg',
+    './assets/clover/clay-packets-purple-bg.jpg',
   ];
   let slideIdx = 0;
   let selectedColorId = 'purple';
@@ -444,7 +444,7 @@ if (clayMainImg) {
       variant: selectedColorName,
       unitPrice: 0.5,
       quantity: qty,
-      image: '/assets/clover/purple-clay-packet.jpg',
+      image: './assets/clover/purple-clay-packet.jpg',
     });
   });
 }
@@ -453,9 +453,9 @@ if (clayMainImg) {
 const kitMainImg = document.getElementById('kit-main-img');
 if (kitMainImg) {
   const slides = [
-    '/assets/clover/clay-kit-box.jpg',
-    '/assets/clover/launch-poster.jpg',
-    '/assets/clover/clay-packets-purple-bg.jpg',
+    './assets/clover/clay-kit-box.jpg',
+    './assets/clover/launch-poster.jpg',
+    './assets/clover/clay-packets-purple-bg.jpg',
   ];
   let slideIdx = 0;
   let qty = 1;
@@ -486,7 +486,7 @@ if (kitMainImg) {
       variant: 'Assorted Colours (12 Packets + Tools)',
       unitPrice: 6.0,
       quantity: qty,
-      image: '/assets/clover/clay-kit-box.jpg',
+      image: './assets/clover/clay-kit-box.jpg',
     });
   });
 }
