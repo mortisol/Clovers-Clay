@@ -46,8 +46,9 @@ const INFO_DATA = {
     rows: [
       ['Team Name', 'CLOVER · UiTM Cawangan Melaka, Alor Gajah Campus'],
       ['Program', 'Diploma in Digital Media Communication Technology (Sem 3)'],
-      ['Instagram & Threads', '@cloverclay.my'],
-      ['TikTok', '@cloverclay.official'],
+      ['TikTok', '@clovers.clay'],
+      ['Instagram', '@cloversclayofficial'],
+      ['Threads', 'Account coming soon — be on the lookout for further info!'],
       ['Response Hours', 'Monday – Saturday, 9:00 AM – 8:00 PM'],
     ],
   },
@@ -335,13 +336,37 @@ document.querySelectorAll('[data-info]').forEach((btn) => {
 document.querySelectorAll('[data-social]').forEach((btn) => {
   btn.addEventListener('click', () => {
     const plat = btn.getAttribute('data-social');
-    const handle = plat === 'tiktok' ? '@cloverclay.official' : '@cloverclay.my';
+    if (plat === 'threads') {
+      openInfoModal(
+        'CLOVER on Threads',
+        `<div style="text-align:center;">
+          <img src="./assets/clover/clover-mascot.png" alt="CLOVER Mascot" style="width:90px; height:90px; margin:0 auto 10px; object-fit:contain;" />
+          <p style="font-family:'Fredoka',sans-serif; font-size:20px; color:var(--purple); margin-bottom:8px;">Coming Soon!</p>
+          <p style="font-size:14px; font-weight:600;">A CLOVER Threads account will be made soon, so make sure to be on the lookout for further info!</p>
+        </div>`
+      );
+      return;
+    }
+
+    if (plat === 'tiktok') {
+      openInfoModal(
+        'CLOVER on TikTok',
+        `<div style="text-align:center;">
+          <img src="./assets/clover/clover-mascot.png" alt="CLOVER Mascot" style="width:90px; height:90px; margin:0 auto 10px; object-fit:contain;" />
+          <p style="font-family:'Fredoka',sans-serif; font-size:20px; color:var(--purple); margin-bottom:8px;">@clovers.clay</p>
+          <p style="font-size:14px; font-weight:600; margin-bottom:14px;">Follow us on TikTok for air-dry clay tutorials, behind-the-scenes crafting by our UiTM Alor Gajah team, and booth restock updates!</p>
+          <a href="https://www.tiktok.com/@clovers.clay" target="_blank" rel="noopener noreferrer" class="pill-yellow-btn" style="margin-top:0;">Visit @clovers.clay</a>
+        </div>`
+      );
+      return;
+    }
+
     openInfoModal(
-      `CLOVER on ${plat.charAt(0).toUpperCase() + plat.slice(1)}`,
+      'CLOVER on Instagram',
       `<div style="text-align:center;">
         <img src="./assets/clover/clover-mascot.png" alt="CLOVER Mascot" style="width:90px; height:90px; margin:0 auto 10px; object-fit:contain;" />
-        <p style="font-family:'Fredoka',sans-serif; font-size:20px; color:var(--purple); margin-bottom:8px;">${handle}</p>
-        <p style="font-size:14px; font-weight:600;">Follow us on ${plat} for air-dry clay tutorials, behind-the-scenes crafting by our UiTM Alor Gajah team, and booth restock updates!</p>
+        <p style="font-family:'Fredoka',sans-serif; font-size:20px; color:var(--purple); margin-bottom:8px;">@cloversclayofficial</p>
+        <p style="font-size:14px; font-weight:600;">Follow us on Instagram for air-dry clay tutorials, behind-the-scenes crafting by our UiTM Alor Gajah team, and booth restock updates!</p>
       </div>`
     );
   });
@@ -370,21 +395,6 @@ if (tiktokCards.length === 3) {
   document.getElementById('tiktok-next')?.addEventListener('click', () => {
     activeIdx = (activeIdx + 1) % 3;
     renderTikTok();
-  });
-  tiktokCards.forEach((card) => {
-    card.addEventListener('click', () => {
-      const idx = Number(card.getAttribute('data-post-idx') || 1);
-      const post = TIKTOK_POSTS[idx];
-      openInfoModal(
-        'CLOVER on TikTok',
-        `<div style="text-align:center;">
-          <img src="${post.image}" alt="${post.title}" style="max-height:340px; margin:0 auto 12px; border-radius:16px; border:1.5px solid var(--purple);" />
-          <p style="font-weight:700; color:var(--purple); margin-bottom:4px;">@cloverclay.official · ${post.likes}</p>
-          <p style="font-weight:700; margin-bottom:6px;">${post.title}</p>
-          <p style="font-size:14px; font-weight:600; color:#555;">${post.caption}</p>
-        </div>`
-      );
-    });
   });
 }
 

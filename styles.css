@@ -809,6 +809,18 @@ p {
   gap: 16px;
 }
 
+.benefits-list {
+  margin: 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.benefits-list li::marker {
+  color: var(--purple);
+}
+
 .pdp-story-img {
   border-radius: 26px;
   overflow: hidden;
