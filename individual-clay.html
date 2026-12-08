@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Individual Clay — CLOVER</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="site-header">
+      <div class="header-inner">
+        <a href="./index.html" class="brand-logo" aria-label="CLOVER Home">
+          <img src="/assets/clover/clover-logo.png" alt="CLOVER" />
+        </a>
+
+        <nav class="desktop-nav" aria-label="Primary Navigation">
+          <a href="./index.html">Home</a>
+          <a href="./individual-clay.html" class="active">Individual Clay</a>
+          <a href="./clay-kits.html">Clay Kits</a>
+          <a href="./about-us.html">About Us</a>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="bag-btn open-cart-btn" aria-label="Open shopping bag">
+            <span>Bag</span>
+            <span class="bag-count">(0)</span>
+          </button>
+
+          <button type="button" id="mobile-menu-btn" class="menu-btn" aria-label="Toggle menu">
+            <svg width="26" height="20" viewBox="0 0 28 22" fill="none" aria-hidden="true">
+              <line x1="2" y1="3" x2="26" y2="3" stroke="#8B75C7" stroke-width="3" stroke-linecap="round" />
+              <line x1="2" y1="11" x2="26" y2="11" stroke="#8B75C7" stroke-width="3" stroke-linecap="round" />
+              <line x1="2" y1="19" x2="26" y2="19" stroke="#8B75C7" stroke-width="3" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile Navigation">
+        <a href="./index.html">Home</a>
+        <a href="./individual-clay.html" class="active">Individual Clay</a>
+        <a href="./clay-kits.html">Clay Kits</a>
+        <a href="./about-us.html">About Us</a>
+        <div class="mobile-menu-sub">
+          <button type="button" data-info="contact">Contact us</button>
+          <button type="button" data-info="booth">Booth</button>
+          <button type="button" data-info="shipping">Shipping</button>
+        </div>
+      </nav>
+    </header>
+
+    <main class="page-wrap">
+      <div class="container">
+        <a href="./index.html" class="back-link">&larr; Back to Home</a>
+        <h1 class="page-title indented">Individual clay</h1>
+
+        <!-- Product Section -->
+        <div class="pdp-grid">
+          <div class="pdp-carousel">
+            <img id="clay-main-img" src="/assets/clover/purple-clay-packet.jpg" alt="Individual clay packet" />
+            <button type="button" id="clay-prev" class="arrow-btn arrow-prev" aria-label="Previous photo">&#8249;</button>
+            <button type="button" id="clay-next" class="arrow-btn arrow-next" aria-label="Next photo">&#8250;</button>
+          </div>
+
+          <div class="pdp-info">
+            <h2 id="selected-color-title">Purple clay</h2>
+
+            <div class="price-row">
+              <span class="price-now">RM 0.50</span>
+              <span class="price-old">RM 0.80</span>
+            </div>
+
+            <!-- 11 Colour Swatches -->
+            <div class="swatch-grid" role="radiogroup" aria-label="Choose clay colour">
+              <button type="button" class="swatch-btn" style="background:#F44336;" data-color-id="red" data-color-name="Red clay" aria-label="Red clay"></button>
+              <button type="button" class="swatch-btn" style="background:#FF9800;" data-color-id="orange" data-color-name="Orange clay" aria-label="Orange clay"></button>
+              <button type="button" class="swatch-btn" style="background:#FFD600;" data-color-id="yellow" data-color-name="Yellow clay" aria-label="Yellow clay"></button>
+              <button type="button" class="swatch-btn" style="background:#2ECC71;" data-color-id="green" data-color-name="Green clay" aria-label="Green clay"></button>
+              <button type="button" class="swatch-btn" style="background:#00BFA5;" data-color-id="teal" data-color-name="Teal clay" aria-label="Teal clay"></button>
+              <button type="button" class="swatch-btn" style="background:#00B8D4;" data-color-id="cyan" data-color-name="Sky Blue clay" aria-label="Sky Blue clay"></button>
+              <button type="button" class="swatch-btn" style="background:#1E88E5;" data-color-id="blue" data-color-name="Cobalt Blue clay" aria-label="Cobalt Blue clay"></button>
+              <button type="button" class="swatch-btn active" style="background:#6C5CE7;" data-color-id="purple" data-color-name="Purple clay" aria-label="Purple clay"></button>
+              <button type="button" class="swatch-btn" style="background:#C026D3;" data-color-id="magenta" data-color-name="Magenta clay" aria-label="Magenta clay"></button>
+              <button type="button" class="swatch-btn" style="background:#F43F5E;" data-color-id="pink" data-color-name="Coral Pink clay" aria-label="Coral Pink clay"></button>
+              <button type="button" class="swatch-btn" style="background:#A1785B;" data-color-id="brown" data-color-name="Cocoa Brown clay" aria-label="Cocoa Brown clay"></button>
+            </div>
+
+            <p class="stock-note">colors while stocks lasts*</p>
+
+            <div class="qty-box">
+              <span>Qty</span>
+              <button type="button" id="clay-qty-dec" class="qty-btn" aria-label="Decrease quantity">&minus;</button>
+              <strong id="clay-qty">1</strong>
+              <button type="button" id="clay-qty-inc" class="qty-btn" aria-label="Increase quantity">+</button>
+            </div>
+
+            <button type="button" id="clay-buy-now" class="buy-now-btn">Buy now</button>
+          </div>
+        </div>
+
+        <!-- Product Story -->
+        <div class="pdp-story">
+          <div class="pdp-story-text">
+            <p>
+              Why buy a whole clay set when you can get exactly what you need?
+              Our <strong>Individual Clay Packets</strong> give you the freedom
+              to choose your favourite colours without spending extra on an
+              entire set!
+            </p>
+            <p>
+              Whether you're trying out a new colour, replacing clay you've run
+              out of, or simply looking for a budget-friendly way to enjoy
+              crafting, we've got you covered.
+            </p>
+          </div>
+
+          <div class="pdp-story-img">
+            <img src="/assets/clover/clay-packets-purple-bg.jpg" alt="Assorted CLOVER individual clay packets with sculpting tools" />
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <nav class="footer-links" aria-label="Footer Navigation">
+          <a href="./about-us.html">About us</a>
+          <button type="button" data-info="contact">Contact us</button>
+          <button type="button" data-info="booth">Booth</button>
+          <button type="button" data-info="shipping">Shipping</button>
+        </nav>
+
+        <div class="footer-brand">
+          <a href="./index.html" aria-label="CLOVER Home">
+            <img src="/assets/clover/clover-logo.png" alt="CLOVER" />
+          </a>
+          <div class="social-row">
+            <button type="button" class="social-btn" data-social="tiktok" aria-label="TikTok">
+              <img src="/assets/clover/icon-tiktok.jpg" alt="TikTok" />
+            </button>
+            <button type="button" class="social-btn" data-social="instagram" aria-label="Instagram">
+              <img src="/assets/clover/icon-instagram.jpg" alt="Instagram" />
+            </button>
+            <button type="button" class="social-btn" data-social="threads" aria-label="Threads">
+              <img src="/assets/clover/icon-threads.jpg" alt="Threads" />
+            </button>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Shopping Bag Drawer -->
+    <div id="cart-backdrop" class="backdrop right" role="dialog" aria-modal="true" aria-label="Shopping Bag">
+      <div class="cart-drawer">
+        <div class="panel-header">
+          <h3>Your Clay Bag</h3>
+          <button type="button" id="close-cart-btn" class="close-btn" aria-label="Close bag">&times;</button>
+        </div>
+        <div id="cart-body" class="panel-body"></div>
+        <div id="cart-footer" class="panel-footer"></div>
+      </div>
+    </div>
+
+    <!-- Info Modal -->
+    <div id="info-backdrop" class="backdrop center" role="dialog" aria-modal="true" aria-label="Information">
+      <div class="modal-box">
+        <div class="panel-header">
+          <h3 id="info-title">Info</h3>
+          <button type="button" id="close-info-btn" class="close-btn" aria-label="Close modal">&times;</button>
+        </div>
+        <div id="info-body" class="panel-body"></div>
+      </div>
+    </div>
+
+    <script type="module" src="./script.js"></script>
+  </body>
+</html>
